@@ -29,9 +29,17 @@ Aplicação web de finanças pessoais para gerenciar receitas e despesas, consul
 
 [Repositório](https://github.com/christiancode26/EconomizaAi) · [Demonstração](https://christiancode26.github.io/EconomizaAi/) · [Release v0.1.0](https://github.com/christiancode26/EconomizaAi/releases/tag/v0.1.0)
 
-### [Pulso Verde](https://github.com/christiancode26/Hackathon_el_nino) — Hackathon acadêmico
+### [Pulso Verde](https://github.com/christiancode26/Pulso_verde-Hackathon) — MVP de hackathon acadêmico
 
-Projeto em equipe para mobilização comunitária e conscientização ambiental, combinando gamificação e dados meteorológicos. O projeto utiliza React, Vite, Tailwind CSS, Supabase e Open-Meteo.
+Protótipo de mobilização comunitária que conecta educação ambiental, missões mensais gamificadas e informações meteorológicas. Fui responsável principal pelo desenvolvimento do projeto em equipe, incluindo interface responsiva, lógica de progresso e integrações experimentais.
+
+**Tecnologias:** React, JavaScript, Vite, Tailwind CSS, Supabase, PostgreSQL e Open-Meteo.
+
+<p align="center">
+  <a href="https://github.com/christiancode26/Pulso_verde-Hackathon"><img src="https://github.com/christiancode26/Pulso_verde-Hackathon/raw/refs/heads/master/docs/screenshots/dashboard.jpg" alt="Dashboard do Pulso Verde em modo demonstração com missões mensais e progresso fictício" width="680"></a>
+</p>
+
+[Repositório](https://github.com/christiancode26/Pulso_verde-Hackathon) · [Como executar a demonstração local](https://github.com/christiancode26/Pulso_verde-Hackathon#executar-localmente)
 
 ### [GlicoCare](https://github.com/christiancode26/glicocare) — Projeto em evolução
 

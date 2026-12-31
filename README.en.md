@@ -29,9 +29,17 @@ A personal finance web application for managing income and expenses, browsing tr
 
 [Repository](https://github.com/christiancode26/EconomizaAi) · [Live demo](https://christiancode26.github.io/EconomizaAi/) · [Release v0.1.0](https://github.com/christiancode26/EconomizaAi/releases/tag/v0.1.0)
 
-### [Pulso Verde](https://github.com/christiancode26/Hackathon_el_nino) — Academic hackathon
+### [Pulso Verde](https://github.com/christiancode26/Pulso_verde-Hackathon) — Academic hackathon MVP
 
-A team project for community engagement and environmental awareness, combining gamification with weather data. The project uses React, Vite, Tailwind CSS, Supabase, and Open-Meteo.
+A community engagement prototype connecting environmental education, gamified monthly missions, and weather information. I was the lead developer on the team project, including its responsive interface, progress logic, and experimental integrations.
+
+**Technologies:** React, JavaScript, Vite, Tailwind CSS, Supabase, PostgreSQL, and Open-Meteo.
+
+<p align="center">
+  <a href="https://github.com/christiancode26/Pulso_verde-Hackathon"><img src="https://github.com/christiancode26/Pulso_verde-Hackathon/raw/refs/heads/master/docs/screenshots/dashboard.jpg" alt="Pulso Verde demo dashboard showing monthly missions and fictional progress" width="680"></a>
+</p>
+
+[Repository](https://github.com/christiancode26/Pulso_verde-Hackathon) · [Local demo setup](https://github.com/christiancode26/Pulso_verde-Hackathon/blob/master/README.en.md#getting-started)
 
 ### [GlicoCare](https://github.com/christiancode26/glicocare) — Evolving project
 
