@@ -47,15 +47,30 @@ A personal project designed to make it easier to record and visualize blood gluc
 
 **Currently exploring:** backend development, databases, software testing, continuous integration, DevOps, and cloud computing.
 
-## Education and experience
+## Education
 
 - **Computer Science** — UNIFRAN (in progress).
 - **Technical Diploma in Business Administration** — ETEC Dr. Júlio Cardoso.
+
+## Courses and qualifications
+
 - **Programming with JavaScript** — Meta, via Coursera (completed).
 - **Algorithms and Programming Logic** — Udemy (completed).
-- **Atonal Produtos Químicos** — experience with production, operational records, and inventory organization.
+- **Artificial Intelligence and Cloud Bootcamp** — DIO (completed).
+- **Software Engineering Immersion: Development in the AI Era** — Alura (completed).
 
-I'm currently studying for the GitHub Foundations certification and deepening my understanding of web development and DevOps fundamentals.
+## Languages
+
+- **Portuguese** — Native.
+- **English** — FISK language education (MET).
+
+## Certification in preparation
+
+- **GitHub Foundations** — Preparing for the exam.
+
+## Professional experience
+
+- **Atonal Produtos Químicos** — experience with production, operational records, and inventory organization.
 
 ## Contact
 
