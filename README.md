@@ -1,77 +1,64 @@
-## Olá, eu sou o Christian 👋
+<p align="center">
+  <img src="assets/banner.png" alt="Christian Rodrigues dos Santos — Computer Science · Full-Stack · DevOps" width="100%">
+</p>
 
-Estudante de Ciência da Computação na UNIFRAN
+<p align="center">
+  <strong>Português</strong> · <a href="README.en.md">English</a>
+</p>
 
+## Sobre mim
 
-Interesse em Desenvolvimento fullstack e DevOps.
+Sou Christian Rodrigues dos Santos, estudante de Ciência da Computação na UNIFRAN, em Franca, SP. Meu foco é o desenvolvimento Full-Stack, com interesse em DevOps e computação em nuvem.
 
-Sou estudante de Ciência da Computação e estou desenvolvendo meus conhecimentos em programação, desenvolvimento de software, bancos de dados, redes e infraestrutura de TI. Busco transformar meus conhecimentos em projetos práticos e evoluir constantemente na área de Tecnologia.
+Desenvolvo projetos práticos para consolidar meus conhecimentos em programação, engenharia de software e versionamento de código. Busco minha primeira oportunidade em desenvolvimento de software, onde possa contribuir com uma equipe e continuar evoluindo.
 
- Tecnologias e Ferramentas
+## Projetos em destaque
 
-Python • C • C++ • C# • HTML • CSS • JavaScript • SQL • Git • GitHub • Figma • Excel • Portugol
+### [EconomizaAi](https://github.com/christiancode26/EconomizaAi) — V0.1 publicada
 
- Experiência Profissional:
-Atonal Produtos Químicos
+Aplicação web de finanças pessoais para gerenciar receitas e despesas, consultar o histórico e acompanhar indicadores financeiros.
 
-Atualmente atuo nas áreas de produção e estoque, desenvolvendo experiência com:
+- JavaScript puro (ES Modules), HTML5, CSS3 e LocalStorage.
+- Arquitetura modular, validação de dados e cálculos financeiros em centavos.
+- Engenharia de requisitos, documentação técnica, Issues, Milestones, Pull Requests e releases.
+- 155 testes aprovados por navegador (Chrome e Edge), conforme os resultados documentados da V0.1.
 
-Apontamento e registro de informações de produção
-Identificação e etiquetagem de produtos
-Organização de estoque e produtos acabados
-Utilização de sistemas de gerenciamento de estoque
-Configuração, calibração e utilização de impressoras
-Impressão de etiquetas e organização de informações
+<p align="center">
+  <a href="https://christiancode26.github.io/EconomizaAi/"><img src="https://github.com/christiancode26/EconomizaAi/raw/refs/heads/main/docs/screenshots/dashboard-desktop.png" alt="Dashboard do EconomizaAi com indicadores financeiros e transações recentes" width="680"></a>
+</p>
 
-Essa experiência contribuiu para o desenvolvimento de organização, atenção aos detalhes, tratamento de informações e resolução de problemas, habilidades que também aplico na minha formação em Tecnologia.
+[Repositório](https://github.com/christiancode26/EconomizaAi) · [Demonstração](https://christiancode26.github.io/EconomizaAi/) · [Release v0.1.0](https://github.com/christiancode26/EconomizaAi/releases/tag/v0.1.0)
 
-Formação e Cursos:
+### [Pulso Verde](https://github.com/christiancode26/Hackathon_el_nino) — Hackathon acadêmico
 
-.Ciência da Computação — UNIFRAN
+Projeto em equipe para mobilização comunitária e conscientização ambiental, combinando gamificação e dados meteorológicos. O projeto utiliza React, Vite, Tailwind CSS, Supabase e Open-Meteo.
 
-.Técnico em Administração — ETEC Dr. Júlio Cardoso
+### [GlicoCare](https://github.com/christiancode26/glicocare) — Projeto em evolução
 
-.Cursos
--Algoritmo e Lógica de Programação — Udemy
--Informática Básica — Cursa EAD
--Inglês — Fundação Richard Rugh(FISK)
--Bootcamp de Inteligência Artificial e Cloud — DIO
--Programming with JavaScript - Meta
--Imersão Engenharia de Software: Dev na era da IA - Alura
+Projeto pessoal com a proposta de facilitar o registro e a visualização de dados glicêmicos. O escopo planejado inclui acompanhamento de registros e geração de relatórios.
 
- Projetos :
- GlicoCare
+## Tecnologias e ferramentas
 
-Aplicação web desenvolvida como projeto pessoal com o objetivo de auxiliar no acompanhamento e gerenciamento do tratamento de pessoas com diabetes.
+**Foco atual**
 
-Tecnologias: HTML • CSS
+![JavaScript](https://img.shields.io/badge/JavaScript-345344?style=flat-square&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-345344?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-345344?style=flat-square&logo=css&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-345344?style=flat-square) ![Git](https://img.shields.io/badge/Git-345344?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-345344?style=flat-square&logo=github&logoColor=white)
 
- Streamify
+**Conhecimentos complementares:** Python, C, C++, C#, Java e Figma.
 
-Protótipo de uma plataforma de streaming desenvolvido como projeto acadêmico, com foco em interface, navegação e experiência do usuário.
+**Em aprofundamento:** desenvolvimento backend, bancos de dados, testes de software, integração contínua, DevOps e cloud.
 
-Tecnologias: HTML • CSS • JavaScript
+## Formação e experiência
 
- Projetos de Banco de Dados
+- **Ciência da Computação** — UNIFRAN (em andamento).
+- **Técnico em Administração** — ETEC Dr. Júlio Cardoso.
+- **Programming with JavaScript** — Meta, via Coursera (concluído).
+- **Algoritmo e Lógica de Programação** — Udemy (concluído).
+- **Atonal Produtos Químicos** — experiência em produção, registros operacionais e organização de estoque.
 
-Projetos acadêmicos envolvendo modelagem de dados, entidades, relacionamentos, chaves primárias, chaves estrangeiras e estruturas relacionais, utilizando SQL e modelos relacionais.
+Atualmente, estudo para a certificação GitHub Foundations e aprofundo meus conhecimentos em desenvolvimento web e fundamentos de DevOps.
 
- Atualmente estudando
+## Contato
 
-Python • SQL • Banco de Dados • Git/GitHub • Backend • JavaScript • Infraestrutura de TI • Engenharia de Software
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-345344?style=flat-square)](https://www.linkedin.com/in/christian-rodrigues-dos-santos-1159113b4/)
 
- Objetivo
-
-Busco uma oportunidade de estágio ou primeira experiência profissional em Tecnologia, onde possa aplicar meus conhecimentos, desenvolver experiência prática, contribuir com a equipe e continuar evoluindo profissionalmente.
-
-Tenho interesse principalmente em:
-
-Desenvolvimento fullstack • Banco de Dados • Computação em nuvem • DevOps 
-
- Contato:
-
-Sinta-se à vontade para explorar meus repositórios e meu perfil, acompanhe minha evolução na área de Tecnologia.
-
-Sempre aprendendo, construindo e buscando novos desafios.  novas adversidades e desafios. 
-
-
+Aberto a oportunidades de estágio e primeira experiência na área de tecnologia.
