@@ -47,15 +47,30 @@ Projeto pessoal com a proposta de facilitar o registro e a visualização de dad
 
 **Em aprofundamento:** desenvolvimento backend, bancos de dados, testes de software, integração contínua, DevOps e cloud.
 
-## Formação e experiência
+## Formação acadêmica
 
 - **Ciência da Computação** — UNIFRAN (em andamento).
 - **Técnico em Administração** — ETEC Dr. Júlio Cardoso.
+
+## Cursos e qualificações
+
 - **Programming with JavaScript** — Meta, via Coursera (concluído).
 - **Algoritmo e Lógica de Programação** — Udemy (concluído).
-- **Atonal Produtos Químicos** — experiência em produção, registros operacionais e organização de estoque.
+- **Bootcamp de Inteligência Artificial e Cloud** — DIO (concluído).
+- **Imersão Engenharia de Software: Dev na Era da IA** — Alura (concluído).
 
-Atualmente, estudo para a certificação GitHub Foundations e aprofundo meus conhecimentos em desenvolvimento web e fundamentos de DevOps.
+## Idiomas
+
+- **Português** — Nativo.
+- **Inglês** — Formação FISK (MET).
+
+## Certificação em preparação
+
+- **GitHub Foundations** — Em estudo para o exame.
+
+## Experiência profissional
+
+- **Atonal Produtos Químicos** — experiência em produção, registros operacionais e organização de estoque.
 
 ## Contato
 
